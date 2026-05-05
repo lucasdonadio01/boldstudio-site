@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bold Studio</title>
+    <!-- Link to our stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+    </style>
+  </head>
+  <body>
+    <!-- Hero section with a glass panel overlay -->
+    <header id="home" class="hero">
+      <div class="hero-content glass">
+        <h1 class="site-title">Bold Studio</h1>
+        <p class="tagline">Branding · Motion · Digital</p>
+        <p class="cta">Creatividad que impulsa tu marca</p>
+      </div>
+    </header>
+
+    <main>
+      <!-- Works / Projects section -->
+      <section id="works" class="section works">
+        <h2>Trabajos</h2>
+        <div class="carousel">
+          <div class="work-item">
+            <img src="images/work1.png" alt="Proyecto 1" />
+            <h3>Placeholder 1</h3>
+            <p>Ejemplo de proyecto en branding y motion.</p>
+          </div>
+          <div class="work-item">
+            <img src="images/work2.png" alt="Proyecto 2" />
+            <h3>Placeholder 2</h3>
+            <p>Ejemplo de proyecto digital creativo.</p>
+          </div>
+          <div class="work-item">
+            <!-- Empty placeholder using pure CSS -->
+            <div class="placeholder">
+              <span>Próximo proyecto</span>
+            </div>
+            <h3>Placeholder 3</h3>
+            <p>Agregá aquí tus trabajos futuros.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- About section -->
+      <section id="about" class="section about">
+        <h2>Quiénes Somos</h2>
+        <p>
+          Somos un estudio de diseño gráfico especialista en branding, motion y
+          digital. Nuestro enfoque combina estética minimalista y tecnología para
+          crear soluciones visuales impactantes.
+        </p>
+      </section>
+
+      <!-- Contact section -->
+      <section id="contact" class="section contact">
+        <h2>Contacto</h2>
+        <p>
+          ¿Interesado en trabajar con nosotros? Escribinos a
+          <a href="mailto:info@boldstudio.com">info@boldstudio.com</a> o
+          completá el formulario:
+        </p>
+        <form
+          action="mailto:info@boldstudio.com"
+          method="POST"
+          enctype="text/plain"
+        >
+          <input type="text" name="name" placeholder="Nombre" required />
+          <input type="email" name="email" placeholder="Email" required />
+          <textarea
+            name="message"
+            placeholder="Mensaje"
+            rows="5"
+            required
+          ></textarea>
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Bold Studio. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

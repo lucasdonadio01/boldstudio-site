@@ -1,0 +1,228 @@
+/*
+  Estilos principales para Bold Studio
+  Utiliza una paleta inspirada en Evangelion con elementos acrílicos y minimalistas.
+*/
+
+/* Variables de color para un acceso rápido a la paleta */
+:root {
+  --bg-dark: #0a0a0f;
+  --bg-panel: rgba(255, 255, 255, 0.05);
+  --text-primary: #f5f5f5;
+  --accent-orange: #ff5f00;
+  --accent-green: #00c853;
+  --accent-purple: #6200ea;
+  --accent-gray: #c5c5c5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: var(--bg-dark);
+  color: var(--text-primary);
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+/* Hero section */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 1rem;
+  /* Fondo degradado con tonos grisáceos */
+  background: linear-gradient(135deg, #1e1e28 0%, #0c0c14 100%);
+  position: relative;
+}
+
+.hero-content {
+  max-width: 600px;
+  text-align: center;
+  z-index: 1;
+}
+
+.hero .site-title {
+  font-size: 3rem;
+  margin: 0;
+  font-weight: 700;
+}
+
+.hero .tagline {
+  font-size: 1.2rem;
+  margin-top: 0.5rem;
+  letter-spacing: 0.1em;
+  color: var(--accent-gray);
+}
+
+.hero .cta {
+  margin-top: 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--accent-orange);
+}
+
+/* Glass effect reusable container */
+.glass {
+  background: var(--bg-panel);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 32px rgba(0, 0, 0, 0.4);
+}
+
+/* Generic section styling */
+.section {
+  padding: 4rem 1.5rem;
+}
+
+.section h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.section h2::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: var(--accent-purple);
+  margin: 1rem auto 0;
+  border-radius: 2px;
+}
+
+/* Works section */
+.carousel {
+  display: flex;
+  overflow-x: auto;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  scroll-snap-type: x mandatory;
+}
+
+.carousel::-webkit-scrollbar {
+  height: 6px;
+}
+
+.carousel::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+}
+
+.carousel::-webkit-scrollbar-thumb {
+  background: var(--accent-purple);
+  border-radius: 3px;
+}
+
+.work-item {
+  flex: 0 0 auto;
+  width: 300px;
+  background: var(--bg-panel);
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: center;
+  scroll-snap-align: center;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(4px);
+  position: relative;
+  color: var(--text-primary);
+}
+
+.work-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 0.75rem;
+}
+
+.work-item .placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 200px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--accent-purple);
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* About & Contact sections */
+.about p,
+.contact p {
+  max-width: 800px;
+  margin: 0 auto 1.5rem;
+  text-align: center;
+}
+
+/* Contact form */
+.contact form {
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+  margin: 0 auto;
+  gap: 0.75rem;
+}
+
+.contact input,
+.contact textarea {
+  padding: 0.75rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-primary);
+  font-size: 1rem;
+  outline: none;
+}
+
+.contact textarea {
+  resize: vertical;
+  min-height: 150px;
+}
+
+.contact button {
+  padding: 0.75rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background: var(--accent-purple);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contact button:hover {
+  background: var(--accent-green);
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  font-size: 0.875rem;
+  color: var(--accent-gray);
+}
+
+@media (min-width: 768px) {
+  .hero .site-title {
+    font-size: 4rem;
+  }
+  .hero .tagline {
+    font-size: 1.4rem;
+  }
+  .hero .cta {
+    font-size: 1.2rem;
+  }
+  .work-item {
+    width: 340px;
+  }
+}
